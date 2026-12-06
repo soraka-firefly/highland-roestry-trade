@@ -1,0 +1,6 @@
+{
+  "name": "Highland Roastery Trade",
+  "description": "B2B Vietnamese Specialty Green Coffee (Fine Robusta & Specialty Arabica) and W240 Cashew Kernel Export Portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
